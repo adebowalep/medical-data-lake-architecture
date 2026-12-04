@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Render previews
+Working/render/
+
+# Udacity course starter files (not redistributed)
+/companyprofile-problemstatement-3.docx
+/datalakearchitecturedesign-starter-1.docx
+/datalakeexecutivepresentation-starter-1.pptx
+Working/source_templates/
+
+# Personal recording and submission package
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.zip
